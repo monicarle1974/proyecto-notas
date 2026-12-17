@@ -4,8 +4,25 @@
   "description": "API de notas para el trabajo de CESA7000",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "test": "jest"
   },
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monicarle1974/proyecto-notas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/monicarle1974/proyecto-notas/issues"
+  },
+  "homepage": "https://github.com/monicarle1974/proyecto-notas#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
 }
