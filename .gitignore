@@ -1,0 +1,41 @@
+# Dependencias (Jest, cuando lo instales)
+node_modules/
+
+# Cobertura de tests (jest --coverage)
+coverage/
+*.lcov
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variables de entorno (por ejemplo, PORT)
+.env
+.env.*
+!.env.example
+
+# Caché y archivos temporales de herramientas
+.npm/
+.eslintcache
+.cache/
+*.tgz
+
+# Archivos de R/RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
