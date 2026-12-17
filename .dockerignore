@@ -1,0 +1,28 @@
+# Dependencias (se instalan dentro con npm ci)
+node_modules
+
+# Git y CI
+.git
+.gitignore
+.github
+
+# Tests y cobertura
+tests
+coverage
+
+# Documentación
+*.md
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Variables de entorno y logs
+.env
+.env.*
+*.log
+
+# Editores y sistema operativo
+.vscode
+.idea
+.DS_Store
