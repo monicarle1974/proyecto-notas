@@ -1,5 +1,14 @@
 pipeline {
   agent any
+
+  tools {
+    nodejs 'node24'
+  }
+
+  options {
+    skipDefaultCheckout()
+  }
+
   stages {
     stage('Comprobar entorno') {
       steps {
